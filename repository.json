@@ -1,0 +1,8 @@
+{
+  "name": "microplane",
+  "description": "Pipedrive fork of Clever/microplane, a CLI tool for making git changes across many repositories",
+  "owner": "DevOPS Tooling",
+  "type": "tool",
+  "status": "released",
+  "region-type": "null"
+}
